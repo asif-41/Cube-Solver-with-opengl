@@ -1,0 +1,107 @@
+# Compiled executables
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Build directories
+build/
+bin/
+obj/
+Debug/
+Release/
+x64/
+Win32/
+
+# Visual Studio files
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Code::Blocks files
+# *.cbp
+*.layout
+*.depend
+
+# Qt Creator files
+CMakeLists.txt.user
+*.pro.user
+*.pro.user.*
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE files
+# .vscode/settings.json
+# .vscode/launch.json
+.idea/
+
+# Backup files
+*.bak
+*.backup
+
+# Core dumps
+core
+
+# OpenGL specific
+*.frag
+*.vert
+shaders/compiled/
+
+# Dependencies
+vendor/
+third_party/
+external/
+
+# Force include OpenGL dependencies (overrides all above rules)
+!Installation/
+!Installation/**

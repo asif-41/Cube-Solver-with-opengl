@@ -1,0 +1,98 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "cppbuild",
+			"label": "compile",
+			"command": "g++",
+			"args": [
+				"-Wall",
+				"-g",
+				"-c",
+				"${fileBasename}",
+				"-o",
+				"build/${fileBasenameNoExtension}.o"
+			],
+			"options": {
+				"cwd": "${fileDirname}"
+			},
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"detail": "compiler: C:\\TDM-GCC-64\\bin\\cpp.exe"
+		},
+		{
+			"type": "shell",
+			"label": "makeExe",
+			"command": "g++",
+			"args": [
+				"-o",
+				"build/${fileBasenameNoExtension}.exe",
+				"build/${fileBasenameNoExtension}.o",
+				"-lfreeglut",
+				"-lopengl32", 
+				"-lglu32", 
+				"-lwinmm", 
+				"-lgdi32"
+			],
+			"options": {
+				"cwd": "${fileDirname}"
+			},
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"detail": "compiler: C:\\TDM-GCC-64\\bin\\cpp.exe"
+		},
+		{
+			"type": "shell",
+			"label": "runExe",
+			"command": "./build/${fileBasenameNoExtension}.exe",
+		},
+		{
+			"type": "shell",
+			"label": "build and run",
+			"dependsOrder": "sequence",
+			"dependsOn":["compile", "makeExe", "runExe"],
+		},
+		{
+			"type": "cppbuild",
+			"label": "normal_build",
+			"command": "g++",
+			"args": [
+				"-o",
+				"build/${fileBasenameNoExtension}.exe",
+				"${file}"
+			],
+			"options": {
+				"cwd": "${fileDirname}"
+			},
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"detail": "compiler: C:\\TDM-GCC-64\\bin\\cpp.exe"
+		},
+		{
+			"type": "shell",
+			"label": "normal_runExe",
+			"command": "./build/${fileBasenameNoExtension}.exe",
+		},
+		{
+			"type": "shell",
+			"label": "normal build and run",
+			"dependsOrder": "sequence",
+			"dependsOn":["normal_build", "normal_runExe"],
+		},
+	]
+}
